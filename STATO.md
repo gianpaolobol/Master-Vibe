@@ -27,3 +27,4 @@ Segue la versione **1.1.0** (`LINEE_GUIDA.md`).
 
 ## Registro aggiornamenti
 - 2026-11-26 [Claude] Prima compilazione dai contenuti del repository; le voci "da confermare" vanno verificate.
+- 2026-12-27 [Claude] Digest giornalieri della settimana 52 (21–27/12) con riepilogo settimanale, PR #6.
